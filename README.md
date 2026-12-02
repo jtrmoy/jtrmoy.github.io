@@ -15,13 +15,9 @@ Publication entries should stay limited to works you can match on [ORCID](https:
 
 ## Portrait
 
-The header shows a JM monogram until a photo is added. Save the photo as `assets/profile.jpg`, then add this image inside the `.avatar` element in `index.html`:
+The header uses `assets/profile.gif` inside the circular avatar. The file is a looping animation: a photo, the CUSAT logo, the KUET logo, and a question mark. Replace that file to change the picture, and keep the image tag’s alt text as `Jyotirmoy Mondal`.
 
-```html
-<img src="assets/profile.jpg" alt="Portrait of Jyotirmoy Mondal">
-```
-
-The initials hide on their own once that image is in the avatar. Leave the image tag out until the file is in place, so the page does not request a missing photo.
+If the GIF fails to load, the image element is removed and the JM monogram shows in the same circle.
 
 ## CV
 

@@ -123,6 +123,7 @@ a:hover {
   color: #f7f3ea;
   display: grid;
   place-items: center;
+  overflow: hidden;
   box-shadow: 0 0 0 1px var(--brass);
   grid-row: span 2;
 }
